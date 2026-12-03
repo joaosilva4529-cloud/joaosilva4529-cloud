@@ -7,7 +7,7 @@
 <img height = 200px src="https://media.tenor.com/CYYMxPW5eHkAAAAM/bottle-flip-zombie.gif">       <img height = 200px src="https://media.tenor.com/RA-OSgTeRm8AAAAM/eevee-dance.gif"> 
 
 <br>
-<p>Conhecimentos </p>
+<h2>Conhecimentos </h2>
 
 <div> 
         <img  height = 44px  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg">
@@ -17,11 +17,19 @@
 
 <br>
 
-<p>Práticas</p>
+<h2>Práticas</h2>
 <div> 
         <img  height = 44px  src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vscode.webp">
         <img  height = 50px  src="https://images.icon-icons.com/3685/PNG/512/github_logo_icon_229278.png">
         <img  height = 45px  src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/git.png">
 </div>
+
+<h2>Comquistas🏆</h2>
+<div> 
+        <img  height = 50px src="https://github.com/user-attachments/assets/1bc75277-48d1-48fb-89ce-aea4245e65f5" />
+</div>
+
+
+
 
 
