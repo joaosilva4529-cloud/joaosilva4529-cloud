@@ -6,6 +6,17 @@
 
 <img height = 200px src="https://media.tenor.com/CYYMxPW5eHkAAAAM/bottle-flip-zombie.gif">       <img height = 200px src="https://media.tenor.com/RA-OSgTeRm8AAAAM/eevee-dance.gif"> 
 
+<br>
+<p>Conhecimentos </p>
+
+<div> 
+        <img  height = 44px  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg">
+        <img  height = 44px  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
+        <img  height = 45px  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">
+</div>
+
+<br>
+
 <p>Práticas</p>
 <div> 
         <img  height = 44px  src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vscode.webp">
