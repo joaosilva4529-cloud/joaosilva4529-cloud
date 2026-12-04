@@ -26,7 +26,10 @@
 
 <h2>Comquistas🏆</h2>
 <div> 
-        <img  height = 50px src="https://github.com/user-attachments/assets/1bc75277-48d1-48fb-89ce-aea4245e65f5" />
+        <img  height = 50px src="https://github.com/user-attachments/assets/1bc75277-48d1-48fb-89ce-aea4245e65f5"/>
+        <img  height = 50px src="https://static.wikia.nocookie.net/hollowknight/images/9/9e/Achievement_Grand_Performance.png/revision/latest/scale-to-width-down/64?cb=20220628073833&path-prefix=pt"/>
+        <img  height = 50px src="https://static.wikia.nocookie.net/callofduty/images/3/3e/Black_Ops_II_Master_achievement_icon_BOII.png/revision/latest/scale-to-width-down/64?cb=20260707225915"/>
+        <img  height = 50px src="https://psxbrasil.com.br/wp-content/uploads/2025/03/43-66.png"/>
 </div>
 
 
