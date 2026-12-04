@@ -2,9 +2,8 @@
 
 <p>Top melhores jogos que ta tendo 🎮🏆🔥 </p>
 
-<img height = 150px src="https://media.tenor.com/u124IXNQxngAAAAM/hollow-knight-dance.gif">             <img  height = 150px src= "https://media.tenor.com/e5450Ev5ZMQAAAAM/frisk-dance.gif">
-
-<img height = 160px src="https://media.tenor.com/CYYMxPW5eHkAAAAM/bottle-flip-zombie.gif">       <img height = 160px src="https://media.tenor.com/RA-OSgTeRm8AAAAM/eevee-dance.gif"> 
+<img height = 120px src="https://media.tenor.com/u124IXNQxngAAAAM/hollow-knight-dance.gif">      <img  height = 120px src= "https://media.tenor.com/e5450Ev5ZMQAAAAM/frisk-dance.gif">
+<img height = 120px src="https://media.tenor.com/RA-OSgTeRm8AAAAM/eevee-dance.gif"> 
 
 <br>
 <h2>Conhecimentos </h2>
